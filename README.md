@@ -12,6 +12,7 @@ fire or non-fire, enabling precise localization of open flame areas.
 Two public datasets were combined and carefully filtered to form the final training set.
 
 **Fire Segmentation Dataset**
+
 Link: https://www.kaggle.com/datasets/killa92/fire-segmentation-dataset
 Key characteristics:
 - RGB aerial images of fire scenes with corresponding binary masks.
@@ -21,6 +22,7 @@ Key characteristics:
   pixel regions. Only samples with IoU above an adaptive threshold were kept.
 
 **FLAME 3 Computer Vision Subset (Sycan Marsh)**
+
 Link: https://www.kaggle.com/datasets/wildcatlab/flame-3-computer-vision-subset-sycan-marsh
 Key characteristics:
 - Paired RGB and thermal infrared images of prescribed burns.
